@@ -1,0 +1,210 @@
+Country,Continent,Population,Total Tests
+US,North America,331198130,63139605
+Brazil,South America,212710692,13206188
+India,Asia,1381344997,22149351
+Russia,Europe,145940924,29716907
+South Africa,Africa,59381566,3149807
+Mexico,North America,129066160,1056915
+Peru,South America,33016319,2493429
+Chile,South America,19132514,1760615
+Colombia,South America,50936262,1801835
+Spain,Europe,46756648,7064329
+Iran,Asia,84097623,2612763
+United Kingdom,Europe,67922029,17515234
+Saudi Arabia,Asia,34865919,3635705
+Pakistan,Asia,221295851,2058872
+Bangladesh,Asia,164851401,1225124
+Italy,Europe,60452568,7099713
+Turkey,Asia,84428331,5081802
+Argentina,South America,45236884,794544
+Germany,Europe,83811260,8586648
+France,Europe,65288306,3992206
+Iraq,Asia,40306025,1092741
+Philippines,Asia,109722719,1669996
+Indonesia,Asia,273808365,1633156
+Canada,North America,37775022,4319172
+Qatar,Asia,2807805,511000
+Kazakhstan,Asia,18798667,2163713
+Egypt,Africa,102516525,135000
+Ecuador,South America,17668824,258582
+Bolivia,South America,11688459,183583
+Sweden,Europe,10105596,863315
+Oman,Asia,5118446,309212
+Israel,Asia,9197590,1872453
+Ukraine,Europe,43705858,1116641
+Dominican Republic,North America,10858648,281926
+Panama,North America,4321282,240995
+Belgium,Europe,11594739,1767120
+Kuwait,Asia,4276658,522200
+Belarus,Europe,9449001,1344303
+United Arab Emirates,Asia,9902079,5262658
+Romania,Europe,19224023,1319369
+Netherlands,Europe,17138756,1079860
+Singapore,Asia,5854932,1474372
+Guatemala,North America,17946899,172712
+Portugal,Europe,10193593,1705474
+Poland,Europe,37842302,2374686
+Nigeria,Africa,206606300,306894
+Honduras,North America,9919704,109292
+Bahrain,Asia,1706669,876700
+Japan,Asia,126435859,938739
+Armenia,Asia,2963811,171600
+Ghana,Africa,31133483,405817
+Kyrgyzstan,Asia,6534479,267718
+Afghanistan,Asia,39009447,90396
+Switzerland,Europe,8660952,822764
+Algeria,Africa,43926079,
+Azerbaijan,Asia,10148243,766179
+Morocco,Africa,36953359,1383816
+Uzbekistan,Asia,33516027,1377915
+Serbia,Europe,8733665,723137
+Moldova,Europe,4032983,128076
+Ireland,Europe,4943200,652917
+Kenya,Africa,53881160,335318
+Venezuela,South America,28427499,1567431
+Nepal,Asia,29186486,731977
+Austria,Europe,9011577,937275
+Costa Rica,North America,5098730,96110
+Ethiopia,Africa,115223736,468814
+Australia,Australia/Oceania,25528864,4631419
+El Salvador,North America,6489514,251271
+Czechia,Europe,10711019,728670
+Cameroon,Africa,26606188,149000
+Cote d'Ivoire,Africa,26437950,104584
+South Korea,Asia,51273732,1613652
+Denmark,Europe,5794279,1654512
+West Bank and Gaza,Asia,5112340,200280
+Bosnia and Herzegovina,Europe,3278650,147021
+Bulgaria,Europe,6942854,294087
+Madagascar,Africa,27755708,46301
+Sudan,Africa,43943536,401
+North Macedonia,Europe,2083365,109946
+Senegal,Africa,16783877,114761
+Norway,Europe,5425471,472841
+Congo (Kinshasa),Africa,89802183,
+Malaysia,Asia,32406372,991333
+French Guiana,South America,299385,41412
+Gabon,Africa,2230563,85369
+Tajikistan,Asia,9557468,
+Guinea,Africa,13164905,14407
+Haiti,North America,11416103,18443
+Finland,Europe,5541604,389500
+Zambia,Africa,18430129,90307
+Luxembourg,Europe,626952,623994
+Mauritania,Africa,4660728,57387
+Paraguay,South America,7141091,135277
+Albania,Europe,2877470,38997
+Lebanon,Asia,6822220,345268
+Croatia,Europe,4102577,125317
+Djibouti,Africa,989387,59909
+Greece,Europe,10417673,619393
+Libya,Africa,6880353,59699
+Equatorial Guinea,Africa,1407001,44356
+Maldives,Asia,541448,85587
+Central African Republic,Africa,4837752,29589
+Hungary,Europe,9657785,352546
+Malawi,Africa,19174839,33466
+Zimbabwe,Africa,14883803,140421
+Nicaragua,North America,6632263,
+Hong Kong,Asia,7503041,692430
+Congo (Brazzaville),Africa,5530506,
+Montenegro,Europe,628074,38427
+Thailand,Asia,69817894,749213
+Somalia,Africa,15933012,
+Mayotte,Africa,273419,13000
+Eswatini,Africa,1161348,20784
+Sri Lanka,Asia,21422362,166737
+Cuba,North America,11325899,285471
+Cabo Verde,Africa,556581,61633
+Namibia,Africa,2545264,29233
+Mali,Africa,20302901,25152
+Slovakia,Europe,5459915,272322
+South Sudan,Africa,11206572,12044
+Slovenia,Europe,2078968,135702
+Lithuania,Europe,2718121,540784
+Estonia,Europe,1326627,122880
+Mozambique,Africa,31333962,65151
+Rwanda,Africa,12981546,286251
+Suriname,South America,587154,2785
+Guinea-Bissau,Africa,1972277,1500
+Benin,Africa,12151976,93677
+Iceland,Europe,341465,149693
+Sierra Leone,Africa,7992169,
+Yemen,Asia,29886897,120
+Tunisia,Africa,11830801,100298
+New Zealand,Australia/Oceania,5002100,486943
+Angola,Africa,32956300,64747
+Uruguay,South America,3474956,126956
+Latvia,Europe,1883936,207909
+Jordan,Asia,10213138,628745
+Liberia,Africa,5068618,
+Uganda,Africa,45867852,288367
+Cyprus,Asia,1208238,216597
+Georgia,Asia,3988368,240473
+Burkina Faso,Africa,20954852,
+Niger,Africa,24281433,9052
+Togo,Africa,8296582,45767
+Syria,Asia,17539600,
+Jamaica,North America,2962478,41840
+Malta,Europe,441663,136713
+Andorra,Europe,77278,3750
+Chad,Africa,16467965,
+Gambia,Africa,2422754,5183
+Sao Tome and Principe,Africa,219544,3079
+Botswana,Africa,2356075,68423
+Bahamas,North America,393616,4814
+Vietnam,Asia,97425470,482456
+Lesotho,Africa,2143943,8771
+Diamond Princess,,,
+San Marino,Europe,33938,6068
+Réunion,Africa,895952,35419
+Channel Islands,Europe,174022,30721
+Guyana,South America,786936,5165
+Tanzania,Africa,59886383,
+Taiwan*,Asia,23821199,82737
+Comoros,Africa,871326,
+Burundi,Africa,11922216,15614
+Burma,Asia,54446389,122290
+Mauritius,Africa,1271985,205285
+Isle of Man,Europe,85078,8627
+Mongolia,Asia,3283344,38334
+Eritrea,Africa,3551175,
+Guadeloupe,North America,400131,18476
+Martinique,North America,375235,12227
+Faeroe Islands,Europe,48882,43045
+Aruba,North America,106812,14047
+Cambodia,Asia,16741375,67807
+Trinidad and Tobago,North America,1399950,9559
+Cayman Islands,North America,65798,31108
+Gibraltar,Europe,33690,23063
+Papua New Guinea,Australia/Oceania,8963009,10808
+Sint Maarten,North America,42924,1115
+Bermuda,North America,62254,26352
+Brunei,Asia,437893,41148
+Barbados,North America,287411,12233
+Turks and Caicos,North America,38768,1252
+Seychelles,Africa,98408,
+Monaco,Europe,39270,38209
+Bhutan,Asia,772443,54589
+Antigua and Barbuda,North America,98010,1500
+Liechtenstein,Europe,38139,900
+Belize,North America,398312,3679
+French Polynesia,Australia/Oceania,281072,5849
+Saint Vincent and the Grenadines,North America,110976,2447
+Saint Martin,North America,38729,1183
+Macao,Asia,650193,4071
+Curaçao,North America,164161,1080
+Fiji,Australia/Oceania,897095,6693
+Saint Lucia,North America,183712,3895
+Timor-Leste,Asia,1320812,4238
+Grenada,North America,112576,6252
+New Caledonia,Australia/Oceania,285769,11099
+Laos,Asia,7285750,29374
+Dominica,North America,72004,1005
+Saint Kitts and Nevis,North America,53237,1146
+Greenland,North America,56780,5977
+Montserrat,North America,4992,61
+Caribbean Netherlands,North America,26247,424
+Falkland Islands,South America,3489,1816
+Holy See,Europe,801,
+Western Sahara,Africa,598682,
