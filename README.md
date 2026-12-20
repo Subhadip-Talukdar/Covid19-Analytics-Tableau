@@ -57,7 +57,7 @@ COVID-19-Global-Dashboard/
 ├── 📁 Dashboard/
 │   ├── Dashboard_1.png
 │   ├── Dashboard_2.png
-│   └── COVID-19_Global_Dashboard.twb
+│   └── COVID-19_Global_Dashboard.twbx
 │
 └── 📄 README.md
 ```
