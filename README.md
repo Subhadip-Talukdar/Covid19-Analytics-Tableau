@@ -1,5 +1,5 @@
 # COVID-19 Global Dashboard | Tableau Data Analytics Project
-
+> **Live Interactive Dashboard:** [View COVID-19 Analytics Dashboard on Tableau Public](https://public.tableau.com/app/profile/subhadip.talukdar/viz/COVID-19_Global_Dashboard/Dashboard1)
 ## Introduction
 
 I recently completed a **COVID-19 Global Dashboard project using Tableau**, focused on analyzing the global impact of the COVID-19 pandemic from January to July 2020.
